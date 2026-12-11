@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">NullSpecterK — terminal de desenvolvimento</title>
+  <desc id="desc">Banner preto e verde com uma janela de terminal e foco em programação e cibersegurança.</desc>
+  <rect width="1200" height="250" rx="18" fill="#050907"/>
+  <rect x="1" y="1" width="1198" height="248" rx="17" fill="none" stroke="#1b5e3b" stroke-width="2"/>
+  <path d="M1 48h1198" stroke="#1b5e3b" stroke-width="2"/>
+  <circle cx="29" cy="25" r="7" fill="#ff5f57"/>
+  <circle cx="53" cy="25" r="7" fill="#febc2e"/>
+  <circle cx="77" cy="25" r="7" fill="#28c840"/>
+  <text x="600" y="31" fill="#8abf9d" font-family="Consolas, 'Courier New', monospace" font-size="15" text-anchor="middle">nullspecterk :: dev-profile</text>
+  <text x="64" y="111" fill="#52ff91" font-family="Consolas, 'Courier New', monospace" font-size="20">adriana@nullspecterk:~$ whoami</text>
+  <text x="64" y="164" fill="#e5fff0" font-family="Consolas, 'Courier New', monospace" font-size="38" font-weight="700">Adriana Eiko Ono</text>
+  <text x="64" y="204" fill="#8abf9d" font-family="Consolas, 'Courier New', monospace" font-size="20">Programação  ·  Android  ·  Estudante de cibersegurança</text>
+  <rect x="688" y="94" width="8" height="28" rx="2" fill="#52ff91" opacity=".9"/>
+</svg>
