@@ -16,7 +16,7 @@
   <text x="700" y="30" fill="#9ba9b9" font-family="Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle">kaiky@github:~ / profile</text>
   <text x="104" y="110" fill="#67e8a5" font-family="Consolas, 'Courier New', monospace" font-size="19">$ whoami</text>
   <text x="100" y="174" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="50" font-weight="700">Kaiky Ono</text>
-  <text x="104" y="215" fill="#c2cfdb" font-family="Arial, sans-serif" font-size="21">Desenvolvedor em formação  ·  Python  ·  JavaScript  ·  Android</text>
+  <text x="104" y="215" fill="#c2cfdb" font-family="Arial, sans-serif" font-size="21">Desenvolvedor em formação  ·  Cibersegurança  ·  Python  ·  Full-stack</text>
   <rect x="103" y="243" width="1194" height="3" rx="2" fill="url(#line)" opacity=".9"/>
   <text x="104" y="275" fill="#7790a0" font-family="Consolas, 'Courier New', monospace" font-size="14">Construindo projetos. Aprendendo um commit por vez.</text>
   <g opacity=".18" fill="none" stroke="#67e8a5"><circle cx="1215" cy="147" r="75"/><circle cx="1215" cy="147" r="58"/><path d="M1140 147h150M1215 72v150M1162 94l106 106M1268 94l-106 106"/></g>

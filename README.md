@@ -17,12 +17,13 @@ nome: Kaiky Ono
 perfil: Desenvolvedor em formação
 experiência: Estagiário em Análise e Desenvolvimento de Sistemas — Kerocont Contabilidade
 local: Sorocaba, SP
-foco: Python, JavaScript, IA e desenvolvimento Android
+foco: Cibersegurança, Python e desenvolvimento full-stack
 formação_atual: Curso de IA Generativa — SENAI-SP
+objetivo_profissional: Segurança ofensiva ética, pentest e DevOps
 contato: https://kaikysec.vercel.app/
 ```
 
-Tenho 16 anos e gosto de aprender construindo: estudo programação, desenvolvo projetos próprios e registro o que descubro pelo caminho. Meu foco atual está em Python, JavaScript, inteligência artificial e aplicações Android.
+Tenho 16 anos e gosto de aprender construindo: estudo programação, desenvolvo projetos próprios e registro o que descubro pelo caminho. Meu foco está em cibersegurança, Python e desenvolvimento full-stack. Quero seguir carreira em segurança ofensiva ética, pentest e DevOps.
 
 ## 🧰 Stack
 
@@ -45,10 +46,10 @@ Tenho 16 anos e gosto de aprender construindo: estudo programação, desenvolvo 
 
 ## 📚 Em estudo
 
-- Desenvolvimento Android com Kotlin
-- Python, JavaScript e fundamentos de desenvolvimento de sistemas
-- Inteligência artificial e IA generativa
-- Cibersegurança e segurança da informação
+- Cibersegurança e fundamentos de segurança da informação
+- Python e desenvolvimento de software
+- Desenvolvimento web full-stack
+- IA generativa
 
 ## ⭐ Projeto principal
 
