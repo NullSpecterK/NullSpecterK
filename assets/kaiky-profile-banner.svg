@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Kaiky Ono — desenvolvedor em formação</title>
+  <desc id="desc">Banner escuro com detalhes verdes e azuis inspirado em uma janela de terminal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#07110d"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54e8a1"/><stop offset=".58" stop-color="#4388f5"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#9fb7ca" stroke-opacity=".055"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1400" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1400" height="300" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1398" height="298" rx="17" fill="none" stroke="#344150"/>
+  <rect x="1" y="1" width="1398" height="48" rx="17" fill="#151d28"/>
+  <path d="M1 49h1398" stroke="#344150"/>
+  <circle cx="28" cy="25" r="6" fill="#f87171"/><circle cx="49" cy="25" r="6" fill="#fbbf24"/><circle cx="70" cy="25" r="6" fill="#4ade80"/>
+  <text x="700" y="30" fill="#9ba9b9" font-family="Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle">kaiky@github:~ / profile</text>
+  <text x="104" y="110" fill="#67e8a5" font-family="Consolas, 'Courier New', monospace" font-size="19">$ whoami</text>
+  <text x="100" y="174" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="50" font-weight="700">Kaiky Ono</text>
+  <text x="104" y="215" fill="#c2cfdb" font-family="Arial, sans-serif" font-size="21">Desenvolvedor em formação  ·  Python  ·  JavaScript  ·  Android</text>
+  <rect x="103" y="243" width="1194" height="3" rx="2" fill="url(#line)" opacity=".9"/>
+  <text x="104" y="275" fill="#7790a0" font-family="Consolas, 'Courier New', monospace" font-size="14">Construindo projetos. Aprendendo um commit por vez.</text>
+  <g opacity=".18" fill="none" stroke="#67e8a5"><circle cx="1215" cy="147" r="75"/><circle cx="1215" cy="147" r="58"/><path d="M1140 147h150M1215 72v150M1162 94l106 106M1268 94l-106 106"/></g>
+  <text x="1215" y="159" text-anchor="middle" fill="#67e8a5" opacity=".7" font-family="Consolas, monospace" font-size="38">&lt;/&gt;</text>
+</svg>
