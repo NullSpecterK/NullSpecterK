@@ -2,7 +2,7 @@
 
 <img src="assets/nullspecterk-banner.svg" alt="NullSpecterK — perfil de programação em terminal" width="100%">
 
-# Adriana Eiko Ono
+# Kaiky
 
 **Programadora · Estudante de cibersegurança**
 
@@ -13,9 +13,9 @@
 ## `$ whoami`
 
 ```text
-adriana@nullspecterk:~$ whoami
-Adriana Eiko Ono — programadora e estudante de cibersegurança.
-adriana@nullspecterk:~$ cat /etc/current-focus
+kaiky@nullspecterk:~$ whoami
+Kaiky — programadora e estudante de cibersegurança.
+kaiky@nullspecterk:~$ cat /etc/current-focus
 Aplicativos Android, desenvolvimento de software e fundamentos de segurança.
 ```
 
