@@ -65,10 +65,10 @@ Aplicativo Android de finanças pessoais em Kotlin, com interface WebView e dado
 
 ### Outros projetos
 
-- [Trilha de Cibersegurança](https://github.com/NullSpecterK/cybersecurity-learning-path) — roteiro interativo para estudos de fundamentos, Web Security e AppSec (repositório privado).
-- [Bot Supervisor de TI](https://github.com/NullSpecterK/azure-ai-foundry-lab) — protótipo Python para organizar solicitações de suporte.
-- [Assistente de Manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant) — experimento de perguntas e respostas com busca em documentos.
-- [Jarvis IA](https://github.com/NullSpecterK/jarvis-ai-assistant) — protótipo de agente com automação local de desktop.
+- [Trilha de Cibersegurança](https://github.com/NullSpecterK/cybersecurity-learning-path) — roteiro interativo para estudos de fundamentos, Web Security e AppSec (repositório privado) · [abrir](https://kaikysec.vercel.app/trilha.html).
+- [Bot Supervisor de TI](https://github.com/NullSpecterK/azure-ai-foundry-lab) — protótipo Python para organizar solicitações de suporte · [demonstração](https://bot-supervisor-ti.vercel.app/).
+- [Assistente de Manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant) — experimento de perguntas e respostas com busca em documentos · [demonstração](https://assistente-manuais-pdf.vercel.app/).
+- [Jarvis IA](https://github.com/NullSpecterK/jarvis-ai-assistant) — protótipo de agente com automação local de desktop · [demonstração](https://jarvis-ia-delta.vercel.app/).
 
 ## 📊 Estatísticas do GitHub
 
