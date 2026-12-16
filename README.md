@@ -16,7 +16,7 @@ Um roteiro em português para sair do zero. São 14 fases, com cursos essenciais
 ## Projetos públicos
 
 - **[Minhas Contas](https://github.com/NullSpecterK/minhas-contas)** · Aplicativo Android e web de organização financeira. [Ver demonstração com dados fictícios](https://minhas-contas-zeta.vercel.app/) · [Baixar código-fonte do Minhas Contas (ZIP)](https://github.com/NullSpecterK/minhas-contas/archive/refs/heads/main.zip)
-- **[Assistente de Manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant)** · Protótipo em Python que busca trechos de um manual para apoiar respostas. [Baixar código-fonte do Assistente (ZIP)](https://github.com/NullSpecterK/pdf-manual-rag-assistant/archive/refs/heads/main.zip)
+- **[Assistente de Manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant)** · Protótipo em Python que busca trechos de um manual para apoiar respostas. [Ver apresentação do Assistente](https://assistente-manuais-pdf.vercel.app/) · [Baixar código-fonte do Assistente (ZIP)](https://github.com/NullSpecterK/pdf-manual-rag-assistant/archive/refs/heads/main.zip)
 - **[Portfólio pessoal](https://github.com/NullSpecterK/personal-portfolio)** · Código e documentação da minha apresentação profissional.
 
 Se um projeto público te ajudar, você pode favoritar o repositório no GitHub.
