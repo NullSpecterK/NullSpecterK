@@ -9,7 +9,7 @@ Sorocaba, SP · [Portfólio](https://kaikysec.vercel.app/) · [LinkedIn de Kaiky
 
 **Uma trilha gratuita em português para quem quer estudar cibersegurança, mas ainda não sabe por onde começar.** São 14 fases e 56 desafios, com os estudos essenciais separados do material de consulta.
 
-[**Experimentar a Trilha**](https://kaikysec.vercel.app/trilha.html#comece-aqui) · [**Ver o estudo de caso**](assets/estudo-de-caso-kaikysec.md) · [KaikySec para PC (prévia)](https://github.com/NullSpecterK/kaikysec-desktop/releases)
+[**Experimentar a Trilha**](https://kaikysec.vercel.app/trilha.html#comece-aqui) · [**Ver o estudo de caso**](assets/estudo-de-caso-kaikysec.md) · [Instalar no Windows ou Linux pelo navegador (PWA)](https://kaikysec.vercel.app/trilha.html#instalar-app) · [Baixar o pacote Linux .deb](https://github.com/NullSpecterK/kaikysec-desktop/releases/download/v1.0.0-preview.1/KaikySec-Trilha-1.0.0-Linux-amd64.deb) · [Instaladores para PC (prévia)](https://github.com/NullSpecterK/kaikysec-desktop/releases/tag/v1.0.0-preview.1)
 
 - **Ponto de partida:** Linux e terminal, sem precisar criar conta.
 - **O que dá para avaliar:** a ordem dos conteúdos, o progresso local e a navegação no celular.
