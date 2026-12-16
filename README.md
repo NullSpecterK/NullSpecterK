@@ -2,16 +2,25 @@
 
 # Kaiky Yoshio
 
-**Segurança de aplicações, desenvolvimento de software e IA aplicada.**  
+**Desenvolvedor em formação com foco em segurança de aplicações (AppSec).**  
 Sorocaba, SP · [Portfólio](https://kaikysec.vercel.app/) · [LinkedIn de Kaiky Yoshio](https://www.linkedin.com/in/kaiky-13122009-ds)
 
-## KaikySec: Trilha de Cibersegurança
+## Projeto em destaque: KaikySec
 
-[**Começar a Trilha gratuitamente**](https://kaikysec.vercel.app/trilha.html#comece-aqui)
+**Uma trilha gratuita em português para quem quer estudar cibersegurança, mas ainda não sabe por onde começar.** São 14 fases e 56 desafios, com os estudos essenciais separados do material de consulta.
 
-Um roteiro em português para sair do zero. São 14 fases, com cursos essenciais separados dos complementos, desafios e acompanhamento de progresso. O ponto de partida é Linux e terminal.
+[**Experimentar a Trilha**](https://kaikysec.vercel.app/trilha.html#comece-aqui) · [**Ver o estudo de caso**](assets/estudo-de-caso-kaikysec.md)
 
-**A Trilha é pública para estudar; o repositório da Trilha é privado.**
+- **Ponto de partida:** Linux e terminal, sem precisar criar conta.
+- **O que dá para avaliar:** a ordem dos conteúdos, o progresso local e a navegação no celular.
+- **O que está aberto:** a aplicação é pública; o repositório da Trilha é privado.
+
+<details>
+<summary>Ver a interface no desktop e no celular</summary>
+
+![A tela Comece Aqui no desktop e no celular, com o próximo passo e o botão Abrir Fase 01](assets/kaikysec-desktop-mobile.webp)
+
+</details>
 
 ## Projetos públicos
 
@@ -23,7 +32,7 @@ Se um projeto público te ajudar, você pode favoritar o repositório no GitHub.
 
 ## Sobre mim
 
-Sou desenvolvedor em formação em Sorocaba. Uso projetos próprios para praticar programação, testar ideias e documentar o que aprendo.
+Sou desenvolvedor em formação em Sorocaba. Construo projetos para praticar desenvolvimento web, segurança de aplicações e IA aplicada.
 
 ## Áreas de estudo
 
