@@ -38,11 +38,16 @@ Sou desenvolvedor em formação em Sorocaba. Construo projetos para praticar des
 
 - Linux, redes e segurança da informação.
 - Segurança de aplicações web (AppSec) e prática autorizada de segurança.
-- Desenvolvimento para web e Android, automação e IA aplicada.
+- Desenvolvimento web, automação e IA generativa.
 
-## Tecnologias
+## O que sei e o que estou aprendendo
 
-🐍 Python · ⚡ JavaScript · 📱 Kotlin e Android  
-🐧 Linux · 🔧 Git · 🌐 Vercel e Supabase
+- **Programação:** Python, Java, JavaScript e lógica de programação.
+- **Web:** HTML e CSS em nível básico.
+- **Em aprendizado:** Linux e Git (prática, sem formação formal em Git).
+- **Formação e cursos:** técnico em Desenvolvimento de Sistemas em andamento; IA Generativa, AI 101 (Microsoft) e Inteligência Artificial (Facens).
+- **Foco de estudo:** cibersegurança, Web Pentest e segurança de aplicações (AppSec).
+
+Para mais informações sobre minha formação, cursos e trajetória, [acesse meu LinkedIn](https://www.linkedin.com/in/kaiky-13122009-ds).
 
 > Pratico segurança apenas em laboratórios próprios ou ambientes com autorização explícita.
