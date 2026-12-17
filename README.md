@@ -26,7 +26,7 @@ Sorocaba, SP · [Portfólio](https://kaikysec.vercel.app/) · [LinkedIn de Kaiky
 
 - **[Minhas Contas](https://github.com/NullSpecterK/minhas-contas)** · Aplicativo Android e web de organização financeira. [Ver demonstração com dados fictícios](https://minhas-contas-zeta.vercel.app/) · [Baixar código-fonte do Minhas Contas (ZIP)](https://github.com/NullSpecterK/minhas-contas/archive/refs/heads/main.zip)
 - **[Assistente de Manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant)** · Protótipo em Python que busca trechos de um manual para apoiar respostas. [Ver apresentação do Assistente](https://assistente-manuais-pdf.vercel.app/) · [Baixar código-fonte do Assistente (ZIP)](https://github.com/NullSpecterK/pdf-manual-rag-assistant/archive/refs/heads/main.zip)
-- **[Portfólio pessoal](https://github.com/NullSpecterK/personal-portfolio)** · Código e documentação da minha apresentação profissional.
+- **[Portfólio pessoal](https://kaikysec.vercel.app/)** · Site oficial com meus projetos. [Código e documentação](https://github.com/NullSpecterK/personal-portfolio).
 
 Se um projeto público te ajudar, você pode favoritar o repositório no GitHub.
 
